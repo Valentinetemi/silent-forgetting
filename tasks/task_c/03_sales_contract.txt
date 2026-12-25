@@ -1,0 +1,6 @@
+Sales framework agreement
+
+The standard contract uses a 12-month subscription period and renews unless
+cancelled 30 days before expiry. Professional services are billed as milestones
+are accepted. The warranty is limited to re-performance of the affected service.
+

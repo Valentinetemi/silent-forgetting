@@ -1,0 +1,6 @@
+Cloud hosting agreement
+
+The hosting provider offers a 99.9% monthly uptime commitment and a service
+credit schedule for outages. Data is encrypted in transit and at rest. Either
+party may terminate for material breach after a 30-day cure period.
+

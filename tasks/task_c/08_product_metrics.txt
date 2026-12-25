@@ -1,0 +1,6 @@
+Product metrics
+
+Active workspaces grew 22% year over year. Weekly usage was strongest in the
+workflow and approvals modules. The product team plans to retire an older
+reporting view after the next release.
+

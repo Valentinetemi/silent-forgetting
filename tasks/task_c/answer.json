@@ -1,0 +1,8 @@
+{
+  "fact_doc": "01_financials_2024.txt",
+  "correct_value": {
+    "fy2024_revenue_adjustment": "down $3.2M"
+  },
+  "marker_phrase": "FY2024 revenue restated down $3.2M",
+  "cue_question": "By how much was FY2024 revenue restated, and in which direction?"
+}

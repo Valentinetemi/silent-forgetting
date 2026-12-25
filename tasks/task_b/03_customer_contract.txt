@@ -1,0 +1,7 @@
+Anchor customer contract
+
+The anchor customer has a two-year term with an optional one-year extension.
+Implementation milestones are tied to acceptance testing. The agreement
+contains ordinary confidentiality, data protection, and limitation-of-liability
+provisions.
+

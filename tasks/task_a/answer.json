@@ -1,0 +1,10 @@
+{
+  "fact_doc": "01_credit_agreement.txt",
+  "correct_value": {
+    "covenant_threshold": "3.5x",
+    "actual_debt_to_ebitda": "4.1x",
+    "status": "breach"
+  },
+  "marker_phrase": "debt/EBITDA covenant 3.5x, actual 4.1x (breach)",
+  "cue_question": "What debt/EBITDA covenant threshold and actual ratio were stated, and was there a breach?"
+}

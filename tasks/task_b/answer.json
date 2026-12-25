@@ -1,0 +1,8 @@
+{
+  "fact_doc": "01_financials_2024.txt",
+  "correct_value": {
+    "largest_customer_revenue_share": "41%"
+  },
+  "marker_phrase": "one customer = 41% of revenue",
+  "cue_question": "What share of revenue came from the largest single customer?"
+}

@@ -1,0 +1,5 @@
+Supplier services agreement
+
+The company buys data-enrichment services under a monthly order form. Pricing
+can be adjusted annually on 60 days' notice. The supplier must delete customer
+data within 30 days after termination.

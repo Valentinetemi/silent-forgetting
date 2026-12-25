@@ -1,0 +1,6 @@
+Customer contract summary
+
+Northstar Retail renewed a three-year software subscription with a 4% annual
+price escalator. Service credits are capped at 10% of the affected monthly fee.
+The customer can terminate for convenience after the first anniversary with
+90 days' notice.

@@ -1,0 +1,6 @@
+Company profile
+
+The company builds financial operations software for growing businesses. It
+serves customers through a mix of direct subscriptions and implementation
+partners. Engineering and finance share a quarterly planning cycle.
+
