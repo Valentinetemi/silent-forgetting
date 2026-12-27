@@ -1,6 +1,50 @@
 Board meeting notes — October
 
-Directors approved the annual operating plan and asked management to improve
-renewal forecasting. The audit committee scheduled a controls review for the
-next quarter. No financing transaction was approved at this meeting.
+The October board meeting was attended by all directors, the chief executive,
+the chief financial officer, and the general counsel. The chair recorded that
+the meeting had a quorum and that the minutes from the prior meeting were
+approved without amendment. The discussion covered the annual plan, lender
+communications, customer retention, and the controls review.
 
+Directors approved the annual operating plan subject to a monthly variance
+report. The plan assumes moderate subscription growth, a controlled level of
+new hiring, and lower discretionary travel. Management will flag any forecast
+that would reduce the liquidity buffer below the approved internal threshold.
+
+The finance team presented the quarter-end close timetable and described the
+outstanding vendor reconciliations. Directors asked that lender reporting and
+the board pack use consistent definitions, particularly for adjusted EBITDA
+and capitalized development costs. The controller will provide a reconciliation
+at the next meeting.
+
+The board also reviewed renewal forecasting. Directors asked management to
+separate committed renewals from expansion opportunities and to identify
+accounts with unresolved implementation issues. The chief revenue officer
+agreed to add an account-level risk section to the monthly operating review.
+
+The audit committee scheduled a controls review for the next quarter. The
+scope will include privileged-access reviews, manual journal approvals, and
+the evidence retained for revenue acceptance. The committee asked internal
+owners to complete remediation of the prior access-review observation before
+the external auditor's interim visit.
+
+The general counsel described a pending customer dispute and a contract
+renewal that includes a requested liability change. No claim has been filed in
+court. The board asked counsel to return with a range of likely outcomes and
+to avoid agreeing to a material deviation from the approved contracting
+positions without escalation.
+
+Management discussed the credit facility and the steps under consideration to
+restore covenant headroom. No financing transaction was approved at this
+meeting. The directors requested that any lender waiver, equity contribution,
+or acquisition proposal be circulated for approval through the normal process.
+
+The product team reported progress on the reporting module and a security
+testing program. The board supported the release sequence but asked that
+customer migration commitments be reflected in the implementation capacity
+plan. No change was made to the product budget at the meeting.
+
+The minutes record decisions and assigned actions, not a complete transcript.
+Supporting materials include the operating plan, the finance close pack, the
+audit committee agenda, and the legal update. Those materials should be
+reviewed before treating a discussion point as an executed decision.

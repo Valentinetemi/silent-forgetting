@@ -1,6 +1,53 @@
 Revolving credit facility
 
-The facility has a $7.5M commitment and matures in 2027. Borrowings bear
-interest at the base rate plus 2.0%. The lender receives quarterly financial
-statements and a borrowing-base certificate.
+The company entered into a revolving credit facility to support working
+capital during implementation-heavy quarters. The facility has a $7.5 million
+commitment and matures in September 2027. Meridian Bank is the administrative
+agent, and borrowings are available subject to the borrowing-base calculation
+and the customary conditions to draw.
 
+Borrowings bear interest at the base rate plus 2.0%. The company pays an unused
+line fee on the undrawn commitment and reimburses the agent for reasonable
+out-of-pocket expenses. The applicable rate is reset according to the notice
+and payment mechanics in the executed agreement, not the internal treasury
+spreadsheet.
+
+The borrowing base is primarily supported by eligible accounts receivable.
+Receivables more than ninety days past due, disputed balances, affiliate
+balances, and certain government receivables are excluded or discounted.
+Finance prepares a customer-level aging schedule each month and the treasury
+team reviews the availability before making a draw request.
+
+The lender receives quarterly financial statements and a borrowing-base
+certificate. The certificate is due fifteen business days after quarter end,
+while annual audited statements are due within 120 days. A delayed certificate
+can restrict further draws even when there is still unused contractual
+commitment.
+
+The facility includes a springing fixed-charge coverage test that applies when
+availability falls below the agreed threshold. The test uses defined cash
+interest, taxes, and scheduled debt service and should not be confused with
+the management EBITDA measure in the operating dashboard.
+
+Permitted liens cover ordinary-course purchase-money financing and equipment
+leases within negotiated baskets. The company may not grant a broad security
+interest to another lender without agent consent. The negative covenant also
+limits asset sales, restricted payments, acquisitions, and changes to the
+business.
+
+The facility is secured by accounts, inventory, deposit accounts, and general
+intangibles of the borrower and the guarantor group. The collateral package
+excludes certain customer data rights and other customary assets. Legal
+reviewed the lien filings after the last annual renewal and found no open
+perfection item.
+
+Management is considering whether to request a seasonal increase in the
+commitment for the next implementation cycle. Before asking the bank, finance
+will provide a twelve-month liquidity forecast and a sensitivity for slower
+collections from large accounts. The request would require lender approval
+and should not be assumed in the base case.
+
+This summary is not a substitute for the executed credit agreement, the
+borrowing-base definitions, or the latest compliance certificate. It is
+intended to identify the documents and calculations that should be tied out
+during financial diligence.

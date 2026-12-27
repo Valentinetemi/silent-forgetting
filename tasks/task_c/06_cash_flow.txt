@@ -1,6 +1,50 @@
 Cash-flow overview
 
-Operating cash flow was positive in the second half of the year. Capitalized
-software spend increased as the analytics module entered development. The
-treasury team keeps a minimum cash buffer for payroll and tax obligations.
+Operating cash flow was positive in the second half of the year. Collections
+improved after the finance team introduced weekly follow-up on overdue
+invoices and linked account owners to the largest balances. The cash forecast
+is updated weekly and separates customer receipts from financing and
+restricted-cash movements.
 
+Capitalized software spend increased as the analytics module entered
+development. The product team records technical feasibility and project
+approval before finance begins capitalization. Preliminary research,
+maintenance, and training remain operating expenses under the current policy.
+
+The treasury team keeps a minimum cash buffer for payroll and tax obligations.
+The buffer is reviewed against the thirteen-week forecast and can be raised
+when a large implementation payroll or annual insurance payment is due. It is
+an internal management limit rather than a covenant threshold.
+
+Accounts receivable was higher at year end because two public-sector
+customers paid after the reporting date. Neither balance is currently
+considered uncollectible. The collections team monitors the aging report and
+escalates invoices that are disputed, pending a purchase-order update, or
+outside the customer's normal payment cycle.
+
+Cash payments include hosting, payroll, commissions, taxes, professional
+services, and capitalized development costs. Finance reviews the payment run
+twice each month and treasury confirms that payments match approved invoices
+and payroll files. A separate approval is required for related-party
+payments.
+
+The company has a secured term loan and a revolving facility. Scheduled debt
+service is included in the base cash forecast, while optional repayments are
+shown only in an upside case. Treasury does not assume a new financing,
+equity contribution, or seasonal increase in facility availability without
+written approval.
+
+The forecast has three scenarios: base, slower collections, and delayed
+renewals. The downside case reduces discretionary hiring and marketing before
+assuming any change to essential support or security work. Management reviews
+the downside case with the board when the cash buffer approaches its internal
+escalation level.
+
+Capital expenditure is focused on security controls, analytics infrastructure,
+and the customer implementation environment. The company has deferred lower
+priority office and equipment purchases. Each material purchase is compared
+with the budget and approved under the delegation matrix.
+
+The cash-flow overview is a management document and does not replace the bank
+statements, debt schedules, or audited cash-flow statement. Amounts should be
+tied to those records before being used in a financing or diligence analysis.

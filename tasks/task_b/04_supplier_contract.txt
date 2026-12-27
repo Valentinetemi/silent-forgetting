@@ -1,5 +1,51 @@
 Supplier services agreement
 
-The company buys data-enrichment services under a monthly order form. Pricing
-can be adjusted annually on 60 days' notice. The supplier must delete customer
-data within 30 days after termination.
+The company buys data-enrichment services under a monthly order form used by
+the sales-operations and compliance teams. The service supplies reference
+attributes, business classifications, and validation results for customer
+records. The supplier's standard terms are supplemented by a data-processing
+schedule signed in the latest renewal.
+
+Pricing can be adjusted annually on 60 days' notice. The order form sets a
+monthly minimum and a per-record charge above the included volume. Finance
+reviews the supplier's usage report against the internal job log before
+approving each invoice. Disputed charges must be raised within thirty days.
+
+The supplier must delete customer data within 30 days after termination,
+subject to a limited retention period for legal compliance. It must confirm
+deletion in writing and must not use customer data for its own marketing.
+Subprocessors require notice and remain subject to equivalent security and
+confidentiality requirements.
+
+The supplier provides a service-level report each month. A sustained failure
+to meet the accuracy or processing-time targets allows the company to request
+a service credit and, after a cure period, terminate the affected order.
+Credits are the agreed remedy for ordinary performance issues and do not
+limit the company's rights for confidentiality or data-protection breaches.
+
+The data-processing schedule requires encryption, access logging, annual
+security testing, and prompt notice of a confirmed incident. The company may
+request an independent assurance report and may audit the supplier's controls
+through a questionnaire or a targeted review. No audit has been requested in
+the current year.
+
+The agreement is non-exclusive. The operations team has tested a second
+provider for a small sample of records, but it is not yet approved for
+production use. A transition would require mapping the supplier's fields and
+revalidating customer-facing outputs before any change in the data pipeline.
+
+Either party may end an order for material breach after thirty days' notice
+and an opportunity to cure. The company may end immediately if continued
+processing would violate applicable law. The supplier may suspend a service
+for undisputed non-payment but must give notice and continue critical
+processing during the dispute period.
+
+Liability is capped at twelve months of fees, with a higher cap for data
+security and confidentiality. The supplier gives a limited indemnity for
+third-party intellectual-property claims arising from its service. The
+company's own customer commitments remain its responsibility.
+
+The main diligence points are the current order volume, the deletion
+certificate, and the latest security report. Procurement should confirm that
+the repository copy matches the supplier's signed renewal before relying on
+this summary.

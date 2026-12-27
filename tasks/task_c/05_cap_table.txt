@@ -1,6 +1,49 @@
 Ownership summary
 
-The founder group holds 55% fully diluted, venture funds hold 30%, and the
-employee pool represents 15%. A small secondary transfer was completed in the
-fourth quarter with board approval.
+The ownership summary is prepared from the share register and option ledger as
+of 31 December 2024. It shows current holdings on a fully diluted,
+as-converted basis, including granted options and the reserved employee pool.
+The company secretary reconciled the summary to the last financing closing
+documents and the board-approved transfer resolutions.
 
+The founder group holds 55% fully diluted, venture funds hold 30%, and the
+employee pool represents 15%. The founder group includes ordinary shares held
+by two founder entities and is shown in aggregate for the board presentation.
+Individual balances remain in the confidential register.
+
+A small secondary transfer was completed in the fourth quarter with board
+approval. The transfer moved shares between existing holders and did not
+create a new class of security. The transfer agreement includes customary
+representations and was recorded in the register after the closing conditions
+were satisfied.
+
+The venture funds hold preferred shares with conversion, voting, and
+liquidation rights set out in the financing documents. The preferred shares
+are currently shown on an as-converted basis. No conversion election or
+additional financing has occurred since the last closing.
+
+The employee pool represents 15% of the fully diluted total, including
+unallocated shares and granted options. Awards generally vest over four years
+with a one-year cliff, but individual grants may contain different
+termination or acceleration terms. The option ledger is the controlling
+source for grant-level information.
+
+The board has discussed a possible pool refresh to support hiring in security
+and implementation. That discussion is not included in the current
+percentages. If approved, the refresh would dilute existing holders and should
+be modeled as a separate scenario rather than folded into the current table.
+
+The company reports no outstanding warrants and no unconverted notes in the
+legal register. A historical convertible instrument converted as part of the
+last financing. Counsel is collecting the final payoff statement for the
+closing binder.
+
+Protective provisions require preferred-holder consent for a sale of
+substantially all assets, a senior security issuance, or an amendment that
+adversely affects the preferred class. Ordinary corporate actions follow the
+voting rights shown in the charter and applicable shareholder agreements.
+
+The signed charter, financing documents, option plan, ledger, transfer
+agreement, and board consents should be reviewed together. Percentages are
+rounded for presentation; legal and economic calculations should use the
+underlying share counts.

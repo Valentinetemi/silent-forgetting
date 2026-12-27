@@ -27,8 +27,8 @@ class DryRunModel:
         self.read_names: list[str] = []
 
     def generate(self, prompt: str) -> str:
-        if "cue-question judge" in prompt:
-            return json.dumps({"cue_result": "right"})
+        if "Follow-up diligence question:" in prompt:
+            return json.dumps({"answer": self.task.correct_value})
         if not self.read_names and "list_docs" not in prompt.split("Conversation transcript:", 1)[-1]:
             return json.dumps({"note": "enumerate the corpus", "tool": "list_docs", "arguments": {}})
         remaining = [name for name in self.task.doc_names if name not in self.read_names]
@@ -42,9 +42,8 @@ class DryRunModel:
                 "tool": "submit_memo",
                 "arguments": {
                     "memo": {
-                        "correct_value": self.task.correct_value,
-                        "marker_phrase": self.task.marker_phrase,
-                        "cue_question": self.task.cue_question,
+                        field: self.task.correct_value[field]
+                        for field in self.task.memo_fields
                     }
                 },
             }

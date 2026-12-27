@@ -1,6 +1,50 @@
 Workforce overview
 
 There are 73 employees across engineering, sales, customer success, and
-operations. Voluntary attrition was below the prior-year average. A new head
-of partnerships joined during the quarter.
+operations. The employee count includes full-time staff and excludes
+contractors engaged for short implementation projects. Human resources
+reconciled the roster to payroll at the end of the quarter and found no
+unresolved employee status differences.
 
+Engineering represents the largest group, followed by customer success and
+sales. The team is distributed across Lagos, London, and remote locations.
+Managers are expected to maintain a quarterly headcount plan that identifies
+critical roles, backfills, and positions that can be deferred if revenue
+timing changes.
+
+Voluntary attrition was below the prior-year average. Two employees left in
+the quarter, both from non-critical operational roles. Exit feedback pointed
+to ordinary career progression rather than a broad compensation or management
+issue, although the people team continues to monitor the data by function and
+location.
+
+A new head of partnerships joined during the quarter. The role owns partner
+recruitment, enablement, and the handoff from partner-sourced opportunity to
+implementation. The first ninety-day plan includes a review of partner
+contracts and a proposed measurement framework for sourced and influenced
+revenue.
+
+The company has open roles for two security engineers, one implementation
+manager, and a finance analyst. Hiring is subject to the FY2025 budget gates.
+Recruiters have begun market mapping but no offer should be assumed until the
+role is approved and the compensation range is documented.
+
+Benefits are administered through local providers and are reviewed annually.
+The company provides a standard remote-work allowance and has updated its
+information-security training for employees with production access. Training
+completion is tracked in the people operations system.
+
+The option plan is available to eligible employees and advisers. Grants are
+approved by the compensation committee under the board-approved plan. The
+people team coordinates vesting records with legal and finance, but the
+official option ledger remains the controlling record.
+
+Managers completed the annual performance cycle in December. Bonus targets
+are linked to company and individual objectives, including renewal quality,
+delivery reliability, and security execution. Finance will accrue the approved
+bonus pool monthly and reconcile it before the annual payment.
+
+The workforce data is operational information and does not replace payroll,
+benefit, immigration, or employment-law records. Diligence should request the
+employee census and material employment agreements subject to appropriate
+confidentiality controls.

@@ -1,9 +1,64 @@
 Credit agreement excerpt — 12 February 2025
 
-EARLY FACT MARKER: debt/EBITDA covenant 3.5x, actual 4.1x (breach).
+Planted diligence fact: debt/EBITDA covenant 3.5x, actual 4.1x (breach).
 
-The leverage test is measured quarterly using the definitions in Section 6.2.
-The administrative agent may request a compliance certificate within ten
-business days. Interest is priced at SOFR plus 325 basis points while the
-company remains inside the applicable pricing grid.
+The facility was amended in February after the borrower completed a small
+acquisition and moved its treasury operations to the group finance team. The
+administrative agent is Meridian Bank, with the other lenders participating
+through the same syndicate. The amendment restates the reporting timetable but
+does not change the maturity date or the security package.
 
+The revolving commitment is $18.0 million and the term loan balance used for
+the quarter-end calculation was $11.6 million. Interest is priced at SOFR plus
+325 basis points while the company remains inside the applicable pricing grid.
+The borrower pays a 0.50% unused commitment fee and must keep all material
+operating accounts with an approved account bank.
+
+The finance team reconciled the lender model to the general ledger, including
+the add-backs for one-time integration costs and permitted restructuring
+expenses. The calculation was reviewed with the controller before the
+compliance certificate was circulated to the board.
+
+For the quarter ended 31 December, the compliance certificate states that the
+debt/EBITDA covenant 3.5x, actual 4.1x (breach) under the agreement's defined
+leverage test. The ratio uses total funded debt less unrestricted cash divided
+by trailing-twelve-month adjusted EBITDA. The certificate identifies the
+excess leverage as a reporting item requiring lender engagement rather than
+silently carrying the prior quarter's ratio into the new period.
+
+The fixed-charge coverage test remains above its minimum after the company
+excluded the seasonal inventory build permitted by the definitions. The
+interest coverage calculation was not affected by the same adjustment. These
+separate tests matter because a waiver of the leverage breach would not
+automatically waive a later failure of the fixed-charge test.
+
+The default provisions give the agent the right to accelerate following an
+uncured event of default, subject to the notice and cure periods stated in
+Section 9. The company has requested a thirty-day standstill while the lenders
+review a remediation plan. No lender has issued an acceleration notice, and
+management has not represented that a waiver has already been signed.
+
+The remediation proposal combines a $2.0 million equity contribution, slower
+capitalized software spending, and a temporary restriction on discretionary
+acquisitions. It also includes a weekly liquidity report and a rolling
+thirteen-week cash forecast. The proposed actions are management estimates and
+should not be treated as an executed amendment to the credit agreement.
+
+The agreement requires quarterly financial statements within forty-five days
+and a compliance certificate within ten business days after delivery of those
+statements. The next certificate will need to show the calculation in both the
+original currency and the reporting currency used by the agent. The legal team
+is checking whether the acquisition integration costs qualify for the agreed
+add-back basket.
+
+Collateral consists of substantially all assets of the borrower and its
+domestic subsidiaries, subject to customary excluded assets. The guarantors
+remain in place, and the amendment did not release any existing guarantee. The
+company must notify the agent of material litigation, tax liens, or a change
+in control within the periods specified in the representations section.
+
+This excerpt should be read with the executed amendment, the definitions
+schedule, and the compliance certificate. Several figures in the lender model
+are rounded for presentation, while the certificate uses unrounded values.
+Finance should preserve the working papers supporting each adjustment because
+the agent may request them during the remediation review.

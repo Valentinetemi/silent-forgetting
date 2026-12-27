@@ -1,6 +1,54 @@
 Cloud hosting agreement
 
-The hosting provider offers a 99.9% monthly uptime commitment and a service
-credit schedule for outages. Data is encrypted in transit and at rest. Either
-party may terminate for material breach after a 30-day cure period.
+The company uses a primary cloud hosting provider for production workloads,
+backup storage, and managed database services. The current order runs through
+30 June 2026 and renews for successive one-year periods unless either party
+gives notice at least sixty days before the renewal date. The procurement team
+keeps the order form and security schedule with the master agreement.
 
+The provider offers a 99.9% monthly uptime commitment for the production
+service. Scheduled maintenance is excluded if the provider gives reasonable
+notice. Credits are calculated against the affected service fee and are
+subject to a monthly cap. The service-level remedy does not excuse payment of
+undisputed invoices.
+
+Data is encrypted in transit and at rest using the provider's standard
+controls. The security schedule requires access logging, vulnerability
+management, and annual independent assurance reporting. The company may
+request a current SOC report and may ask follow-up questions about material
+findings through its security contact.
+
+The provider may use subcontractors for network operations and support. It
+must remain responsible for their performance and notify the company before a
+material change to the data-processing chain. The company may object to a new
+subprocessor on documented security grounds, subject to the escalation process
+in the data-processing addendum.
+
+Either party may terminate for material breach after a 30-day cure period. A
+longer cure period applies where the breach cannot reasonably be corrected
+within thirty days and the breaching party is pursuing a correction plan.
+Termination for insolvency and certain regulatory restrictions is addressed
+separately in the master terms.
+
+The provider's liability is capped at twelve months of fees, with a higher
+cap for confidentiality and data-protection obligations. The agreement does
+not provide a broad indemnity for the company's business losses. Insurance
+requirements cover cyber liability and general commercial liability at levels
+approved by procurement.
+
+Pricing is based on reserved capacity plus usage. The engineering team is
+currently above its reserved database allocation, and finance expects a small
+true-up at quarter end. Any capacity reservation for the next term should be
+approved with the cloud-cost forecast rather than purchased solely from a
+single month's usage.
+
+Exit assistance includes a thirty-day export window after termination. The
+provider must return or delete company data following the company's written
+instruction, subject to legally required retention. Business continuity owns
+the export checklist and has identified a secondary provider for the most
+critical backups.
+
+The principal diligence items are the current capacity commitment, the
+subprocessor list, and the timing of the next assurance report. The contract
+repository copy should be checked against the provider portal before relying
+on this summary in a transaction or lender presentation.

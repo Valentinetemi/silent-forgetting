@@ -1,6 +1,51 @@
 Cap table summary
 
-The CEO owns 38% on a fully diluted basis, the CTO owns 14%, employees and
-advisers hold 10%, and institutional investors hold the balance. The latest
-option grant was approved in November.
+This capitalization summary is prepared as of 31 December 2024 using the
+company's share ledger, option register, and the board consents for the latest
+financing. Percentages are shown on a fully diluted, as-converted basis. The
+summary includes outstanding options and the reserved pool but does not
+include an unapproved future pool increase.
 
+The CEO owns 38% on a fully diluted basis, the CTO owns 14%, employees and
+advisers hold 10%, and institutional investors hold the balance. The founder
+holdings are ordinary shares subject to the transfer and vesting terms in
+their agreements. No founder has exercised a right to acquire additional
+shares during the current year.
+
+Institutional investors hold Series A preferred shares with a one-to-one
+conversion ratio and a non-participating liquidation preference. The latest
+financing closed in May and included a small secondary transfer. The transfer
+changed the identity of one selling holder but did not change the aggregate
+institutional ownership percentage in this summary.
+
+The latest option grant was approved in November for employees in product,
+engineering, and customer success. Awards generally vest over four years with
+a one-year cliff. The option register records the exercise price, vesting
+start date, and any termination-related acceleration for each award.
+
+Employees and advisers hold 10% including granted options. A further portion
+of the option pool is reserved but unallocated. The board has discussed
+refreshing the pool before the next hiring cycle, but no refresh has been
+approved and it is excluded from the current ownership percentages.
+
+The company has no outstanding warrants according to the legal register. A
+convertible instrument issued before the Series A financing converted in May,
+and the conversion shares are included in the institutional investor balance.
+The secretary is obtaining a final payoff and conversion confirmation for the
+closing binder.
+
+Voting rights generally follow as-converted ownership, subject to protective
+provisions in the preferred share documents. Certain actions require consent
+from a preferred majority, including a senior security issuance, a sale of
+substantially all assets, or an amendment that adversely affects the preferred
+class.
+
+The table does not show individual grant recipients or tax elections. Those
+details remain in the confidential option register. Any transaction model
+should use the ledger for share counts and should separately model dilution
+from a proposed financing and any pool refresh.
+
+The signed charter, financing documents, option plan, option register, and
+board consents are the controlling records. Rounded percentages may not sum
+to exactly 100% in a presentation, so the underlying share counts should be
+used for legal and economic calculations.

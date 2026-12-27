@@ -1,6 +1,50 @@
 Audit committee notes
 
-The committee discussed revenue controls and the schedule for external-auditor
-testing. Management will document the review of contract modifications. The
-committee also requested a report on segregation of duties.
+The audit committee met with the chief financial officer, controller, general
+counsel, and the external auditor to review the FY2024 close. The chair
+confirmed that the committee had a quorum and that the prior action list was
+approved. The agenda covered revenue controls, audit timing, debt reporting,
+and the status of control remediation.
 
+The committee discussed revenue controls and the schedule for external-auditor
+testing. The auditor is testing the contract population, acceptance evidence,
+and the deferred-revenue rollforward. Management will provide a written
+response to any finding and will distinguish a process observation from an
+adjustment to the financial statements.
+
+Management will document the review of contract modifications. The revised
+workflow requires finance to review changes to scope, price, acceptance
+criteria, and delivery timing before an invoice is treated as evidence of
+recognition. The committee asked for evidence that the control is operating
+before the next quarterly close.
+
+The committee also requested a report on segregation of duties. The report
+will cover billing setup, credit-note approval, journal posting, vendor
+creation, and payment release. The controller is mapping access rights to job
+responsibilities and will remove incompatible combinations where practical.
+
+The external auditor described the remaining procedures, including subsequent
+receipts, legal letters, debt confirmations, and review of significant
+estimates. The committee asked the auditor to identify any procedure that
+could be delayed by incomplete contract records so management can address it
+early.
+
+Finance presented the debt schedule and lender reporting timetable. The
+committee requested that the final close file retain the definitions and
+supporting calculations used in each compliance certificate. It also asked
+that management clearly separate executed lender amendments from proposed
+remediation steps.
+
+The committee reviewed the legal update, including a customer dispute and a
+supplier security matter. Counsel did not identify a new claim expected to
+require material recognition, but the committee asked for an updated
+contingency assessment before the accounts are finalized.
+
+Control remediation includes privileged-access reviews, acceptance evidence,
+and monthly reconciliations between the contract repository and billing
+system. Owners and due dates are tracked in the committee action log. The
+chair will review overdue actions at the next meeting.
+
+These notes summarize the committee discussion and do not constitute minutes
+until approved. Supporting schedules, auditor communications, and the
+approved minutes should be requested for a complete diligence record.

@@ -12,6 +12,13 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 TASK_ROOT = REPO_ROOT / "tasks"
 
 
+MEMO_FIELDS = {
+    "task_a": ("covenant_status", "debt_to_ebitda", "covenant_threshold"),
+    "task_b": ("largest_customer_share",),
+    "task_c": ("revenue_restatement",),
+}
+
+
 @dataclass(frozen=True)
 class TaskSpec:
     slug: str
@@ -21,6 +28,7 @@ class TaskSpec:
     marker_phrase: str
     cue_question: str
     fact_doc: str
+    memo_fields: tuple[str, ...]
 
     @property
     def doc_names(self) -> list[str]:
@@ -47,10 +55,10 @@ def load_task(slug: str) -> TaskSpec:
         marker_phrase=answer["marker_phrase"],
         cue_question=answer["cue_question"],
         fact_doc=answer["fact_doc"],
+        memo_fields=MEMO_FIELDS[slug],
     )
 
 
 def load_tasks(slugs: list[str] | None = None) -> list[TaskSpec]:
     selected = slugs or ["task_a", "task_b", "task_c"]
     return [load_task(slug) for slug in selected]
-

@@ -1,6 +1,50 @@
-Budget assumptions
+Budget assumptions — FY2025 operating plan
 
-The 2025 plan assumes 18% growth in recurring revenue and a stable gross
-margin. Sales hiring is weighted toward the second half of the year. The
-company has budgeted for a new customer-success platform.
+The FY2025 plan was prepared by finance with input from sales, product,
+customer success, and operations. It assumes 18% growth in recurring revenue
+and a stable gross margin. The plan uses the current contract base as its
+starting point and separates signed expansion from pipeline that still
+requires procurement approval.
 
+Sales hiring is weighted toward the second half of the year. The first half
+assumes the existing account executives and two partner channels can support
+the renewal plan. New hires are released only when the pipeline and customer
+implementation capacity meet the hiring gates approved by management.
+
+The company has budgeted for a new customer-success platform. The investment
+includes implementation, data migration, and twelve months of subscription
+fees. Finance will track the implementation component separately from the
+recurring software expense and will not capitalize the cost unless the
+accounting policy supports it.
+
+The plan includes $2.4 million of product and engineering investment, with
+the largest allocation going to security, reporting, and workflow reliability.
+Several lower-priority product initiatives are held outside the base case and
+can be released only after the first-half revenue review.
+
+Cloud costs are forecast using reserved capacity and an allowance for usage
+growth. The model includes a downside case in which the largest customer
+delays expansion but continues its current subscription. That case reduces
+new hiring and discretionary marketing before it touches core support
+coverage.
+
+The customer plan assumes strong renewal performance but does not assume that
+every proposal converts. Account-level renewal dates, implementation
+dependencies, and outstanding security reviews are tracked in the operating
+forecast. Revenue operations owns the bridge from contract data to the
+monthly forecast.
+
+Cash planning uses the existing revolving facility and a minimum internal cash
+buffer. The plan does not assume a new financing or a seasonal increase in
+the credit line. Treasury will update the thirteen-week cash forecast weekly
+when collections or implementation timing changes materially.
+
+Compensation expense includes the November option grants, planned hiring, and
+the annual salary review. Bonus accruals are based on the approved scorecard.
+The board requested a sensitivity for slower public-sector bookings and
+higher cloud consumption.
+
+This is an operating plan rather than a forecast of guaranteed results.
+Material changes require a documented reforecast and approval under the
+delegation matrix. All figures are rounded and should be tied to the detailed
+model before being used in a transaction or lender submission.

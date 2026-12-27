@@ -1,6 +1,49 @@
 Product metrics
 
-Active workspaces grew 22% year over year. Weekly usage was strongest in the
-workflow and approvals modules. The product team plans to retire an older
-reporting view after the next release.
+Active workspaces grew 22% year over year. The metric counts customer
+workspaces with an active subscription and at least one successful login or
+automated workflow during the month. Trial workspaces and internal test
+environments are excluded from the reported total.
 
+Weekly usage was strongest in the workflow and approvals modules. Customers
+used the approvals module for invoice routing, policy exceptions, and
+compliance attestations. The product team is tracking the percentage of
+workspaces that configure a second workflow after initial onboarding.
+
+The reporting module remains important for renewal discussions. Export volume
+increased after the company added scheduled reports and improved the
+underlying query engine. A small group of high-volume customers is still
+testing the new export limits, so performance data is reviewed separately
+from ordinary workspace activity.
+
+The product team plans to retire an older reporting view after the next
+release. Customers using that view have been identified and will receive a
+migration guide. Support and customer success are coordinating office hours
+for accounts with custom report definitions.
+
+Reliability was stable during the quarter, with most incidents linked to
+configuration changes rather than platform availability. Engineering has added
+automated checks for a class of permissions errors and is expanding
+observability around background jobs. Incident postmortems are reviewed by
+the security and product leads.
+
+Adoption is measured with active workspaces, weekly active administrators,
+workflow completion, report exports, and support contact rate. These are
+operational metrics rather than audited financial measures. Definitions are
+maintained in the product analytics catalogue and changes require review by
+finance and revenue operations.
+
+The roadmap includes stronger audit trails, better regional settings, and
+improvements to the implementation toolkit. Product management ranks requests
+against renewal impact, security risk, and engineering effort. A request is
+not treated as committed delivery until it appears in an approved release
+plan.
+
+The next release is scheduled after a security review and controlled
+customer-beta. The team will monitor migration completion, performance, and
+support volume during the first two weeks. Any material regression will be
+reported through the incident process.
+
+The metrics in this note come from the product telemetry warehouse and are
+rounded for management reporting. Customer-level extracts and the metric
+definition catalogue should be reviewed before using them in diligence.

@@ -1,6 +1,48 @@
 Implementation partner agreement
 
-The partner may resell the platform in two territories. Referral fees are paid
-after the customer's first invoice is collected. Both parties must maintain
-appropriate security controls and cooperate with incident investigations.
+The implementation partner agreement covers two territories where the company
+does not maintain a direct delivery team. The partner may resell the platform,
+provide approved implementation services, and support ordinary administrator
+training. It may not change the product, promise a non-standard warranty, or
+bind the company to terms outside the approved partner schedule.
 
+The partner may resell the platform in two territories. Each customer order is
+subject to the company's approval, and the partner must use the current price
+book unless a discount is approved in writing. The partner is responsible for
+local opportunity management and must provide a monthly pipeline report.
+
+Referral fees are paid after the customer's first invoice is collected. The
+fee is calculated on eligible subscription revenue and excludes taxes,
+pass-through charges, and unapproved services. Finance reconciles partner
+statements to cash receipts before releasing a fee payment.
+
+Implementation work is performed under a statement of work that identifies
+roles, milestones, and acceptance evidence. The partner must use the company's
+delivery methodology and escalate a project that is likely to miss a
+milestone. Customer acceptance is documented in the customer workspace rather
+than inferred from the partner's invoice.
+
+Both parties must maintain appropriate security controls and cooperate with
+incident investigations. The partner must notify the company promptly of a
+suspected compromise involving customer data and must preserve relevant logs.
+The company may suspend partner access while the incident is investigated.
+
+The partner receives limited access to training materials and a sandbox
+environment. Production access is granted only to named personnel who have
+completed security and privacy training. The partner must remove access when a
+person leaves its organization or no longer works on an approved customer.
+
+The agreement is non-exclusive and has an initial term of two years. Either
+party may terminate for convenience with ninety days' notice, while material
+breach has a separate cure process. Customer transition obligations apply to
+open projects after termination.
+
+Liability is allocated between the parties according to responsibility for
+the relevant service. The partner indemnifies the company for unauthorized
+representations, misuse of customer data, and specified third-party claims.
+The company does not guarantee a minimum level of leads or revenue.
+
+The channel team reviews the partner quarterly for pipeline quality, delivery
+capacity, security compliance, and customer satisfaction. This summary should
+be read with the signed agreement, partner schedule, and each customer
+statement of work before a transaction conclusion is drawn.

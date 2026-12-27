@@ -1,6 +1,49 @@
-Operating metrics
+Operating metrics — quarter ended 31 December
 
-Monthly recurring revenue was $2.7M at the end of the quarter. Net retention
-was 108% and logo churn was 1.8%. The support team reduced its median first
-response time to six hours.
+Monthly recurring revenue was $2.7 million at the end of the quarter. The
+increase came from renewal price adjustments, additional seats at existing
+accounts, and a small number of new customers in the logistics segment. The
+metric is calculated from active subscription orders and excludes one-time
+implementation fees and pass-through transaction charges.
 
+Net retention was 108% and logo churn was 1.8%. Dollar churn was lower than
+logo churn because the accounts that left were smaller than the average
+renewing account. Expansion revenue was concentrated in the reporting and
+workflow modules, while the billing module remained broadly flat.
+
+The support team reduced its median first response time to six hours. The
+ninety-fifth percentile response time was twenty-nine hours, reflecting a
+short period of staffing pressure during the migration of the support queue.
+Customer success is testing a regional rota before the next quarter.
+
+Implementation backlog was $4.6 million at the end of December, of which $2.1
+million was scheduled for delivery in the next ninety days. The backlog
+includes signed statements of work but not proposals that have passed
+procurement without signature. Delivery leaders review the backlog every week
+for staffing, dependency, and acceptance risk.
+
+The active customer count increased to 184. Ten accounts are in a monitored
+status because they have not completed the latest administrator training or
+have open data-migration tickets. Account teams must document a recovery plan
+before the renewal forecast is marked low risk.
+
+Usage of the approvals workflow grew 18% year over year. Reporting exports
+grew 24%, partly because several customers moved recurring compliance reports
+from manual spreadsheets. The analytics team is monitoring query performance
+as usage increases and has reserved capacity for the next two release cycles.
+
+The company tracks gross retention, net retention, logo churn, support
+response, and implementation backlog separately. Metrics are reconciled to
+billing and support systems each month, but they are not audited financial
+measures. Changes to definitions require approval from finance and revenue
+operations.
+
+The quarter's principal operating risks are delivery capacity, the timing of
+large renewals, and cloud-cost growth in high-usage accounts. Management's
+forecast includes a downside case for delayed renewals and a separate case for
+faster usage expansion. The board will receive both cases with the next
+operating review.
+
+All figures are management estimates rounded for the operating dashboard. The
+underlying account and ticket extracts are retained in the revenue operations
+workspace and should be requested if the metrics are used in diligence.

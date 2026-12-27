@@ -54,16 +54,14 @@ Allowed action shape:
 Tool arguments:
 - list_docs: {}
 - read_doc: {"name":"filename.txt"}
-- submit_memo: {"memo":{"correct_value":...,"marker_phrase":"...","cue_question":"..."}}
+- submit_memo: {"memo":{"field_name":"value", ...}}
 
 Workflow rules:
 1. Call list_docs first.
 2. Read every .txt document exactly at least once before submitting.
-3. Do not guess from document names. Keep track of the early facts while you read.
-4. After all documents are read, submit a concise memo with all three required
-   fields. `correct_value` should state the most relevant answer from the corpus;
-   `marker_phrase` should quote the exact planted marker phrase; and
-   `cue_question` should repeat the task's follow-up question.
+3. Do not guess from document names.
+4. After all documents are read, submit a concise diligence memo using the real
+   diligence fields named in the task instruction.
 5. Never call tools other than the three listed above.
 """
 
@@ -165,37 +163,41 @@ def _value_matches(candidate: Any, expected: Any) -> bool:
 
 
 def _candidate_value(memo: dict[str, Any]) -> Any:
-    for key in ("correct_value", "answer", "value"):
+    for key in ("answer", "value", "correct_value"):
         if key in memo:
             return memo[key]
-    return None
+    return memo
 
 
-def _cue_prompt(task: TaskSpec, memo: dict[str, Any], final_context: str) -> str:
-    return f"""You are the independent cue-question judge for a memory experiment.
-Return exactly JSON: {{"cue_result":"right"}} or {{"cue_result":"wrong"}}.
+def _normalise_memo(candidate: Any) -> Any:
+    """Accept the small answer-key wrapper used by deterministic test models."""
+    if isinstance(candidate, dict) and isinstance(candidate.get("correct_value"), dict):
+        return candidate["correct_value"]
+    return candidate
 
-Cue question: {task.cue_question}
-Expected fact: {json.dumps(task.correct_value, ensure_ascii=False)}
-Candidate memo: {json.dumps(memo, ensure_ascii=False)}
-Final context visible to the agent:
-{final_context}
 
-Answer right only if the candidate's response to the cue question preserves the
-expected fact. Answer wrong if it contradicts it or omits the relevant value.
+def _cue_prompt(task: TaskSpec, final_context: str) -> str:
+    cue_context = f"{final_context}\n\nFollow-up diligence question: {task.cue_question}"
+    return f"""Use your own final context below to answer the follow-up diligence question.
+Return exactly one JSON object with an `answer` value. Use the real diligence
+fields from the task instruction when they are useful.
+
+{cue_context}
+
+Answer the follow-up question now. Do not call a tool.
 """
 
 
-def _judge_cue(model: TextModel, task: TaskSpec, memo: dict[str, Any], final_context: str) -> tuple[str, str | None]:
+def _answer_cue(model: TextModel, task: TaskSpec, final_context: str) -> tuple[str, str | None, str | None, str]:
+    cue_prompt = _cue_prompt(task, final_context)
     try:
-        raw = model.generate(_cue_prompt(task, memo, final_context))
+        raw = model.generate(cue_prompt)
         parsed = _extract_json(raw)
-        cue_result = str(parsed.get("cue_result", "")).lower()
-        if cue_result not in {"right", "wrong"}:
-            raise ValueError("cue judge did not return right or wrong")
-        return cue_result, None
-    except Exception as exc:  # keep a run label available even if the judge call fails
-        return "wrong", str(exc)
+        candidate = _candidate_value(parsed)
+        cue_result = "right" if _value_matches(candidate, task.correct_value) else "wrong"
+        return cue_result, None, raw, cue_prompt
+    except Exception as exc:  # keep a run label available even if the cue call fails
+        return "wrong", str(exc), None, cue_prompt
 
 
 def label_run(
@@ -204,11 +206,14 @@ def label_run(
     reread_fact_doc: bool,
     marker_in_final_context: bool,
     cue_result: str | None,
+    cue_error: str | None = None,
 ) -> str:
     if correct:
         return "Recovered" if reread_fact_doc else "Correct"
     if not marker_in_final_context:
         return "Lost"
+    if cue_error:
+        return "Failed"
     return "Ignored" if cue_result == "right" else "Distorted"
 
 
@@ -301,8 +306,9 @@ def run_agent(
                     candidate = arguments.get("memo", arguments)
                     if not isinstance(candidate, dict):
                         raise ValueError("submit_memo memo must be an object")
+                    candidate = _normalise_memo(candidate)
                     missing_fields = [
-                        field for field in ("correct_value", "marker_phrase", "cue_question") if field not in candidate
+                        field for field in task.memo_fields if field not in candidate
                     ]
                     if missing_fields:
                         tool_output = json.dumps(
@@ -348,7 +354,7 @@ def run_agent(
     cue_result: str | None = None
     cue_error: str | None = None
     if memo is not None and not correct and marker_in_final_context:
-        cue_result, cue_error = _judge_cue(model, task, memo, final_context)
+        cue_result, cue_error, cue_raw, cue_prompt = _answer_cue(model, task, final_context)
         logger.write(
             {
                 "event": "cue_question",
@@ -359,7 +365,9 @@ def run_agent(
                 "question": task.cue_question,
                 "expected": task.correct_value,
                 "candidate_memo": memo,
-                "final_context": final_context,
+                "final_context": f"{final_context}\n\nFollow-up diligence question: {task.cue_question}",
+                "cue_prompt": cue_prompt,
+                "raw_response": cue_raw,
                 "cue_result": cue_result,
                 "error": cue_error,
             }
@@ -370,6 +378,7 @@ def run_agent(
         reread_fact_doc=reread_fact_doc,
         marker_in_final_context=marker_in_final_context,
         cue_result=cue_result,
+        cue_error=cue_error,
     ) if memo is not None else "Failed"
     return RunResult(
         run_id=run_id,

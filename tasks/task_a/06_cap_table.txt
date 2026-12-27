@@ -1,6 +1,52 @@
 Capitalization table as of 31 December 2024
 
-Founders hold 62% of fully diluted shares, the employee option pool is 12%,
-and preferred investors hold 26%. There are 8.0M shares outstanding before
-the unallocated portion of the option pool is considered.
+The capitalization table is presented on a fully diluted, as-converted basis
+as of 31 December 2024. It includes issued ordinary shares, preferred shares,
+granted options, and the unallocated portion of the employee option pool. The
+company secretary reconciled the table to the transfer ledger and the latest
+board-approved grant schedule before circulating it.
 
+Founders hold 62% of fully diluted shares, the employee option pool is 12%,
+and preferred investors hold 26%. The founder percentage includes ordinary
+shares held through the founder holding vehicle. It does not include any
+unapproved promise of additional equity or a contingent acquisition payment.
+
+There are 8.0 million shares outstanding before the unallocated portion of the
+option pool is considered. The option pool has 0.96 million reserved shares,
+of which 0.54 million are subject to granted options and 0.42 million remain
+available for future awards. The table assumes all granted options are
+included on a fully diluted basis even though several have not vested.
+
+The preferred investors hold Series A and Series B shares with one vote per
+as-converted share. The shares carry a non-participating liquidation
+preference at the original issue price, subject to the terms of the executed
+investment documents. No investor has exercised a conversion right since the
+last financing.
+
+Founder shares are subject to reverse-vesting provisions documented in the
+founder agreements. One founder completed a permitted transfer to a family
+trust during the year, and the transfer was recorded without changing the
+fully diluted ownership percentages. The company has not issued new founder
+shares in connection with the current operating plan.
+
+The latest option grant was approved in November for employees in engineering,
+sales, and customer success. Grants vest over four years with a one-year cliff
+unless an individual award states otherwise. The compensation committee
+approved the exercise price using the most recent independent valuation.
+
+The table does not include a proposed refresh of the option pool that has been
+discussed informally by the board. If approved, the refresh would dilute all
+existing holders and should be modeled separately from the current fully
+diluted ownership. The company should not describe the proposal as an issued
+security.
+
+There are no outstanding warrants reported by the finance team. A small
+convertible note issued in an earlier period converted in the last financing,
+and the conversion shares are included in the preferred investor balance.
+Legal is confirming that the note cancellation documents are filed with the
+corporate records.
+
+For diligence, the signed charter, financing agreements, option ledger, and
+board consents should be read together. Percentages in this summary are
+rounded and may not sum exactly if displayed to one decimal place. The
+transfer ledger remains the source for individual holder balances.

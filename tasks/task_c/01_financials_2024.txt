@@ -1,8 +1,55 @@
 Restatement memorandum — FY2024
 
-EARLY FACT MARKER: FY2024 revenue restated down $3.2M.
+Planted diligence fact: FY2024 revenue restated down $3.2M.
+
+This memorandum explains an adjustment identified during the final review of
+the FY2024 revenue schedule. The review compared signed statements of work,
+customer acceptance records, invoices, and the deferred-revenue rollforward.
+The issue is limited to implementation arrangements where delivery and
+acceptance occurred in different reporting periods.
+
+The affected contracts were entered into during a period of rapid customer
+growth. Project managers recorded completion dates in the implementation
+tracker, while finance relied on invoice status and the milestone schedule.
+That process was adequate for ordinary projects but did not consistently
+capture a customer's contractual acceptance condition.
 
 The adjustment corrects the timing of implementation revenue recognized before
-customer acceptance. The revised schedule will be included in the filed annual
-accounts, and management is updating the related deferred-revenue rollforward.
+customer acceptance. Subscription revenue for the same customers is not part
+of the identified issue. The accounting team also reviewed credit notes and
+post-year-end acceptance records to confirm that the analysis did not omit a
+related contract.
 
+After the contract-by-contract review, management concluded that FY2024 revenue
+restated down $3.2M. The adjustment reduces reported revenue for the
+period and moves the affected amount into deferred revenue until the
+applicable acceptance conditions are met. The revised schedule will be
+included in the filed annual accounts.
+
+The related cost-of-sales and commission schedules were reviewed separately.
+Certain implementation costs remain deferred or capitalized under the existing
+policy, while commissions linked to the affected contracts will be recognized
+when the revised revenue criteria are met. Finance is documenting each
+conclusion in the close file rather than applying a blanket percentage.
+
+The restatement does not change cash collected from customers. It changes the
+period in which qualifying revenue is recognized and therefore affects
+reported growth, gross margin presentation, and performance measures tied to
+FY2024 revenue. Management will explain the difference between the original
+board pack and the revised statutory schedule.
+
+The external auditor has received the contract population, acceptance
+evidence, and revised rollforward. The audit team is testing the completeness
+of the population and the calculation of deferred revenue. No conclusion
+should be drawn about the final audit opinion until those procedures are
+complete.
+
+Control remediation includes a required acceptance evidence field in the
+billing workflow, a monthly contract-to-revenue review, and clearer ownership
+between project management and finance. The controller will sample milestone
+invoices before the next quarterly close and report exceptions to the audit
+committee.
+
+This memorandum is based on the current close file and may be updated after
+the auditor completes its procedures. Amounts are in U.S. dollars and rounded
+only where the supporting schedule states that they are rounded.

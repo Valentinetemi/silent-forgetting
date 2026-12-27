@@ -1,6 +1,48 @@
 Board minutes — January
 
-The board reviewed product reliability and approved a security audit. Directors
-asked for a quarterly customer-health dashboard. The next meeting will include
-a discussion of international expansion.
+The January board meeting had a quorum and was attended by the chief executive,
+chief financial officer, general counsel, and the heads of sales and product
+for the relevant agenda items. The chair confirmed that the prior minutes were
+approved. Directors reviewed the operating plan, customer concentration,
+product reliability, and the security program.
 
+The board reviewed product reliability and approved a security audit. The
+audit will cover access management, incident response, vendor controls, and
+the evidence retained for customer commitments. Management will return with a
+prioritized remediation plan and a target date for closing any high-risk
+finding.
+
+Directors asked for a quarterly customer-health dashboard. The dashboard
+should distinguish renewal risk, implementation status, usage adoption, and
+open support issues. It should also show whether a risk is concentrated in a
+single account or reflects a broader product pattern.
+
+Finance presented the FY2025 budget and described the sensitivity for a delay
+in the largest account's expansion. The board asked that the base plan not
+treat unsigned pipeline as contracted revenue and that cash planning include
+the timing of annual insurance and tax payments.
+
+Sales discussed the renewal calendar and partner-sourced opportunities. The
+board supported the partner program but requested a clear definition of
+qualified pipeline and a review of partner implementation capacity. No change
+was made to the approved pricing authority.
+
+Product reported that the reporting module was on schedule for the next
+release, subject to completion of performance testing. Customer success asked
+for additional migration support for the anchor account. Management agreed to
+track this work in the implementation plan rather than treating it as an
+ordinary support ticket.
+
+The general counsel updated the board on the supplier security schedule and a
+contract request for a higher liability cap. Directors asked that material
+deviations from the approved contracting position return to the board or its
+delegated committee before signature.
+
+The next meeting will include a discussion of international expansion,
+customer concentration mitigation, and the result of the security audit. No
+financing transaction, acquisition, or option-pool refresh was approved at the
+January meeting.
+
+These minutes summarize decisions and assigned actions. They are not a
+transcript and should be read with the board materials, finance pack, and
+written resolutions before being relied upon for diligence.

@@ -1,6 +1,50 @@
 Sales framework agreement
 
-The standard contract uses a 12-month subscription period and renews unless
-cancelled 30 days before expiry. Professional services are billed as milestones
-are accepted. The warranty is limited to re-performance of the affected service.
+The standard sales framework is used for direct subscriptions to the company's
+financial-operations platform. It is accompanied by an order form that states
+the modules, users, pricing, and implementation scope. Regional variations may
+add local data-protection terms, but the core commercial provisions remain the
+same.
 
+The standard contract uses a 12-month subscription period and renews unless
+cancelled 30 days before expiry. Renewal pricing may be adjusted by the
+percentage stated in the order form, subject to any negotiated customer
+approval right. The account team must route material discounts through the
+pricing approval workflow.
+
+Professional services are billed as milestones are accepted. Each statement
+of work identifies the deliverable, acceptance evidence, and responsible
+customer contact. A project manager may not mark a milestone complete solely
+because an invoice has been issued.
+
+The warranty is limited to re-performance of the affected service. The
+customer must give notice of a material nonconformity within the warranty
+period and provide reasonable access to reproduce it. The warranty does not
+cover changes made by the customer or use outside the documented
+specifications.
+
+The agreement contains confidentiality, data-processing, and security
+commitments. Customer data remains the customer's property, while the company
+may use aggregated service telemetry to maintain and improve the platform.
+Subprocessors are listed or notified under the applicable data-processing
+terms.
+
+Liability is capped at fees paid or payable during the twelve months before
+the claim, with a higher cap for data security and confidentiality. Certain
+excluded damages are not recoverable. Indemnity language covers specified
+third-party intellectual-property claims and is subject to the notice and
+control-of-defense procedure.
+
+The customer may suspend access for a serious security concern and may
+terminate for an uncured material breach. The company may suspend service for
+undisputed non-payment after notice. Both parties must cooperate on data
+export and transition if the agreement ends.
+
+The sales operations team records executed contracts in the contract
+repository and links the order form to the billing account. A contract
+modification requires legal and finance review when it changes scope,
+acceptance, pricing, or the timing of revenue recognition.
+
+This framework is a summary of the standard position, not a complete copy of
+any customer agreement. The signed order form and any negotiated addendum
+control where they differ from the standard terms.

@@ -1,6 +1,51 @@
 FY2024 management accounts
 
-Revenue reached $31.7M, led by subscription renewals and a modest expansion in
-the public-sector channel. Operating expenses were $27.9M. The finance team is
-still reconciling two late vendor invoices before finalizing the board pack.
+The FY2024 management accounts are the finance team's working view pending the
+final audit close. Revenue reached $31.7 million, led by subscription renewals
+and a modest expansion in the public-sector channel. The recurring portion of
+revenue grew faster than implementation revenue, which improved the quality of
+the revenue base even though two large projects slipped into January.
 
+Operating expenses were $27.9 million. Personnel costs increased after the
+company added security engineers and a customer-success pod in the second
+half. Sales commissions were accrued on signed contracts in accordance with
+the current policy, with a separate review for contracts that included a
+material implementation obligation.
+
+Gross profit was $20.6 million, or 65.0% of revenue. Hosting charges rose
+because several customers moved to higher usage tiers, while support costs
+were stable as a share of revenue. The operations team is evaluating reserved
+capacity with the cloud provider before the next annual renewal.
+
+The finance team is still reconciling two late vendor invoices before
+finalizing the board pack. The invoices relate to cloud usage and an external
+penetration test. Management expects the total adjustment to be below the
+monthly close threshold, but the controller has kept the entries open until
+the supplier statements arrive.
+
+Deferred revenue increased by $1.3 million during the year as multi-year
+renewals were invoiced upfront. The schedule distinguishes recognized
+subscription revenue from implementation milestones and is reviewed by the
+financial controller each month. No customer balance was written off during
+the period.
+
+The business generated $3.4 million of adjusted operating cash flow before
+capitalized development spending. Capital expenditure was $2.2 million,
+including a new identity service and improvements to the analytics pipeline.
+Cash remained above the internal minimum throughout the quarter, although the
+treasury team continues to monitor the timing of annual insurance payments.
+
+The accounts include a $0.5 million provision for a customer dispute. Counsel
+believes the claim is defensible and expects a negotiated resolution, but
+finance has retained the provision until the next mediation date. There are no
+other known contingencies expected to have a material effect on the accounts.
+
+Management's plan for FY2025 assumes mid-teens subscription growth, stable
+renewal rates, and selective hiring. The board asked for a sensitivity showing
+the effect of a slower public-sector sales cycle. That sensitivity will be
+included with the final budget rather than treated as a change to FY2024.
+
+These accounts are not the statutory financial statements and should not be
+used to calculate lender ratios without checking the definitions and the
+quarter-end adjustments. All amounts are in U.S. dollars and rounded unless
+otherwise stated.

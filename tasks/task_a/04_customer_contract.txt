@@ -1,6 +1,56 @@
-Customer contract summary
+Customer contract summary — Northstar Retail
 
-Northstar Retail renewed a three-year software subscription with a 4% annual
-price escalator. Service credits are capped at 10% of the affected monthly fee.
-The customer can terminate for convenience after the first anniversary with
-90 days' notice.
+Northstar Retail renewed a three-year software subscription covering workflow,
+billing, and reporting modules. The renewal was signed in November and has an
+effective date of 1 January. The customer operates in four countries and uses
+separate workspaces for its retail and distribution divisions, with one
+consolidated invoice each month.
+
+The annual contract value at signing was $1.42 million. Subscription fees are
+billed quarterly in advance, while implementation services are billed against
+accepted milestones. The contract team has stored the order form, security
+addendum, and implementation statement of work in the contract repository.
+
+The customer renewed for three years with a 4% annual price escalator. The
+escalator applies to the platform subscription but not to pass-through
+transaction charges. Any change to the licensed user count is priced from the
+rate card in effect at the next renewal anniversary.
+
+Implementation is scheduled in three waves. Northstar accepted the first wave
+in December and requested a two-week extension for the reporting migration.
+The extension does not change the subscription start date. The project manager
+must record acceptance in the customer portal before finance releases the
+associated milestone invoice.
+
+Service credits are capped at 10% of the affected monthly fee. The customer
+must report an availability issue within thirty days and allow the company a
+reasonable opportunity to investigate. Credits are the customer's exclusive
+remedy for ordinary service-level failures, except where the agreement's
+security and confidentiality remedies apply.
+
+Northstar can terminate for convenience after the first anniversary with
+90 days' notice. It must pay fees accrued through the termination date and
+cannot receive a refund for a prepaid quarter unless the company agrees in
+writing. Termination for uncured material breach remains available to both
+parties under the standard notice procedure.
+
+The limitation of liability is twelve months of fees paid or payable, with
+separate uncapped categories for confidentiality, data protection violations,
+and indemnified third-party intellectual-property claims. The customer asked
+for an unlimited liability position during negotiation, but the signed order
+form retains the negotiated cap.
+
+Northstar owns its uploaded transaction records. The company may use
+aggregated, de-identified usage information to improve the service. Support
+personnel may access production data only through approved support procedures,
+and the security addendum requires annual access reviews for privileged users.
+
+Renewal risk is currently considered moderate because the customer has
+requested additional reporting features before its first anniversary. The
+account team has a written adoption plan and a quarterly executive review.
+Legal should be consulted before any discount, scope change, or revised
+implementation schedule is promised in an email.
+
+The signed agreement, order form, and security addendum control over this
+summary. The summary is intended for diligence orientation and does not
+replace a clause-by-clause review of the executed documents.

@@ -1,6 +1,49 @@
 Term loan summary
 
-The term loan balance was $11.0M at year end and amortizes quarterly. The
-agreement requires annual audited statements within 120 days. Excess cash flow
-prepayments are subject to customary baskets and exceptions.
+The company has a secured term loan used to finance product development and
+the acquisition of a small implementation business. The term loan balance was
+$11.0 million at year end and amortizes quarterly. The scheduled maturity is
+June 2028, subject to the customary acceleration and repayment provisions in
+the executed agreement.
 
+Interest is payable quarterly at the reference rate plus the agreed margin.
+The margin steps down if the company satisfies the applicable leverage
+condition and provides a timely compliance certificate. Treasury calculates
+the expected payment using the lender's rate notice rather than the budget
+model's assumption.
+
+The agreement requires annual audited statements within 120 days and quarterly
+management accounts within forty-five days. The borrower must provide a
+compliance certificate, borrowing-base information where applicable, and
+notice of material litigation or a change in control.
+
+Excess cash flow prepayments are subject to customary baskets and exceptions.
+The calculation excludes permitted investments, certain taxes, and approved
+capital expenditures. Finance prepares a draft calculation after the annual
+close and gives the lender an opportunity to review the supporting schedule.
+
+The loan is secured by substantially all assets of the borrower and the
+guarantor subsidiaries, with exclusions for specified contracts and
+intellectual-property rights. Existing account-bank liens and ordinary-course
+purchase-money liens are permitted within the negotiated baskets.
+
+The negative covenants limit additional debt, liens, restricted payments,
+asset sales, acquisitions, and changes to the nature of the business. The
+company has a small acquisition basket and an investment basket for
+implementation partners. Any transaction outside those baskets requires
+lender consent.
+
+Mandatory prepayments apply to certain asset-sale proceeds, insurance
+recoveries, and debt issuances. The company may make optional prepayments
+without premium, subject to minimum amounts and the notice mechanics. A
+prepayment does not automatically reduce the revolving commitment.
+
+The agreement contains standard events of default for non-payment, covenant
+breach, insolvency, misrepresentation, and cross-default. Cure periods and
+materiality thresholds should be checked against the executed document before
+management describes an issue as a default.
+
+The legal and finance teams are maintaining a closing binder with the
+agreement, amendments, security documents, financial statements, and
+certificates. This summary is an orientation document and is not a substitute
+for the definitions or the lender's final calculation.

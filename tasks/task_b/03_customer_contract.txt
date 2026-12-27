@@ -1,7 +1,54 @@
 Anchor customer contract
 
-The anchor customer has a two-year term with an optional one-year extension.
-Implementation milestones are tied to acceptance testing. The agreement
-contains ordinary confidentiality, data protection, and limitation-of-liability
-provisions.
+The anchor customer contract covers automated compliance workflows for a
+national healthcare network. The signed order includes the core platform,
+reporting, and administrator training. A separate statement of work covers
+integration with the customer's identity provider and the migration of records
+from its legacy system.
 
+The contract has a two-year initial term with an optional one-year extension.
+The customer must give notice before the extension date if it does not intend
+to renew. Fees are invoiced annually in advance, with implementation fees
+invoiced against the milestones described in the statement of work.
+
+Implementation milestones are tied to acceptance testing. The customer has
+five business days to identify a material failure after a milestone package
+is delivered. If no material failure is identified during that period, the
+milestone is treated as accepted, subject to the limited re-performance
+obligation in the agreement.
+
+The implementation is divided into data migration, policy configuration, and
+reporting. Data migration is complete for the first region, while the
+remaining regional work is scheduled after the customer's security review.
+The account team has documented dependencies on customer data owners and
+third-party identity administrators.
+
+The agreement contains ordinary confidentiality, data protection, and
+limitation-of-liability provisions. The customer requested a higher
+cybersecurity liability cap, but the signed contract uses the negotiated
+super-cap for confidentiality and data-protection claims. General damages are
+subject to a cap based on fees paid during the twelve months before the claim.
+
+The customer owns its data and may export it in a supported format during the
+term. The company may process service telemetry in aggregated form to improve
+performance and reliability. Access to customer data is limited to authorized
+personnel and is logged under the company's support procedures.
+
+Pricing includes a platform subscription and a usage component based on the
+number of compliance cases processed. The usage component is reconciled
+quarterly. A price review is permitted at renewal but not during the initial
+term, unless the customer's licensed scope changes by written order.
+
+The customer may terminate for uncured material breach and may suspend access
+for a serious security incident while the parties investigate. The company
+may suspend service for undisputed non-payment after notice. Both parties
+must cooperate on a transition plan if the contract ends.
+
+Renewal risk is linked to completion of the reporting migration and adoption
+by the customer's regional teams. The account manager has scheduled an
+executive business review and will track open implementation issues separately
+from the subscription renewal forecast.
+
+The executed agreement, order form, statement of work, and data-processing
+addendum should be reviewed together. This operational summary does not alter
+the contract's notice periods, acceptance mechanics, or liability provisions.

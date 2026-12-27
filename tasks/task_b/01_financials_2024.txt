@@ -1,9 +1,56 @@
 FY2024 revenue concentration note
 
-EARLY FACT MARKER: one customer = 41% of revenue.
+Planted diligence fact: one customer = 41% of revenue.
 
-The concentration is disclosed because the customer is renewing a multi-year
-agreement and has requested a revised implementation schedule. Total FY2024
-revenue was $19.6M, with the remaining customer base spread across healthcare,
-retail, and logistics accounts.
+This note accompanies the FY2024 financial statements and focuses on customer
+concentration, renewal exposure, and the quality of the revenue base. Total
+FY2024 revenue was $19.6 million, up from $16.8 million in the prior year.
+Subscription fees represented the majority of the increase, while professional
+services were affected by the timing of two implementation projects.
 
+The revenue ledger was reconciled to the billing system and then grouped by
+legal customer rather than by individual workspace. Related entities were
+combined where the commercial relationship and payment responsibility were
+under common control. The review also checked credit notes issued after year
+end and identified no material change to the reported total.
+
+The largest account is a national healthcare network that uses the platform
+for compliance workflows across its clinics. Its agreement contains renewal
+options, an implementation schedule, and a separate data-processing addendum.
+The account team has classified the renewal as active but has not yet received
+the final purchase order for the next expansion phase.
+
+The concentration analysis in the finance schedule records that one customer
+= 41% of revenue. The percentage is calculated against FY2024 reported
+revenue, before any forecast expansion or pipeline opportunities. It is a
+single-customer exposure rather than a group of unrelated customers and is
+therefore disclosed separately in the concentration note.
+
+The remaining customer base is spread across healthcare, retail, and logistics
+accounts. The next five customers together contributed 23% of revenue, and
+none of those accounts individually exceeded 6%. Several smaller customers
+are still in implementation, so their first full-year contribution may not be
+visible in the current renewal metrics.
+
+Management has begun a concentration mitigation plan. It includes developing
+two new vertical packages, increasing partner-led demand generation, and
+assigning a second executive sponsor to the largest account. These actions
+could diversify future revenue but do not reduce the disclosed historical
+concentration.
+
+The anchor customer requested a revised implementation schedule after a
+change in its internal security review. The change moves one reporting
+workstream into the following quarter but does not cancel the subscription
+term. Finance will monitor whether any implementation milestone remains
+eligible for recognition at the reporting date.
+
+Credit risk is assessed separately from concentration. The largest customer
+has paid invoices within agreed terms for the last eight quarters, although
+the most recent invoice remained outstanding at year end because the
+customer's procurement portal was being migrated. No specific bad-debt
+provision was recorded for the account.
+
+This note is based on the final revenue ledger and management's customer
+master. It should be read with the signed contract, the subsequent-receipts
+schedule, and the deferred-revenue rollforward. Percentages are rounded to
+the nearest whole percentage point in the board presentation.

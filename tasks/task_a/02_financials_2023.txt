@@ -1,6 +1,51 @@
 FY2023 financial snapshot
 
-Revenue was $28.4M and adjusted EBITDA was $5.9M. Cash at year end was $2.1M,
-with $1.4M of inventory on hand. The audit was completed without a qualified
-opinion. Gross margin improved after a freight contract was renegotiated.
+The FY2023 accounts cover the twelve months ended 31 December and were
+prepared on the same basis as the current management accounts. Revenue was
+$28.4 million, compared with $23.9 million in the prior year. Subscription
+renewals contributed most of the growth, while implementation work remained
+subject to project timing and customer acceptance.
 
+Adjusted EBITDA was $5.9 million after removing a $0.6 million restructuring
+charge and $0.2 million of non-recurring legal fees. Management's adjusted
+measure is used in the board pack but is not identical to the EBITDA definition
+in the credit agreement. The finance team maintains a reconciliation between
+the two measures for lender reporting.
+
+Gross margin improved after a freight contract was renegotiated and the
+company consolidated several small third-party warehouses. Hosting and
+support costs increased with the customer base, though the increase was lower
+than the associated recurring revenue growth. The monthly close process was
+shortened by two working days during the final quarter.
+
+Cash at year end was $2.1 million, with $1.4 million of inventory on hand.
+Accounts receivable days rose from 43 to 48 because two public-sector invoices
+were paid after the reporting date. Management did not identify a material
+collectability issue, but the auditor asked for a larger subsequent-receipts
+sample in the year-end working papers.
+
+The audit was completed without a qualified opinion. The auditor noted the
+usual control observations around access reviews and manual journal approval.
+Those observations were reported to the audit committee and did not result in
+a restatement or a scope limitation.
+
+Capital expenditure was $1.8 million, principally for servers, security tools,
+and the first phase of a reporting module. Depreciation and amortization was
+$1.1 million. The company capitalizes qualifying software development costs
+after technical feasibility is established and expenses preliminary research.
+
+Operating expenses included $8.7 million of sales and marketing costs, $6.4
+million of product and engineering costs, and $4.5 million of general and
+administrative costs. Headcount ended the year at 91 employees. The annual
+bonus accrual was recorded in December and paid in the following February.
+
+The board approved a 2024 plan based on continued renewal growth and modest
+price increases. It also asked management to separate implementation margin
+from subscription margin in future reporting. This distinction is now included
+in the monthly operating review and should make the next year comparison more
+useful.
+
+The figures in this snapshot are rounded to the nearest $0.1 million. They
+should be tied to the signed financial statements before being quoted in a
+transaction document. The cash figure excludes a restricted deposit held for a
+customer security requirement.
