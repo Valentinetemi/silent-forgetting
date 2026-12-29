@@ -1,0 +1,8 @@
+run_id,task,condition,replicate,model,steps,correct,reread_fact_doc,fact_doc_reads,marker_in_final_context,cue_result,label,memo,error,cue_error
+task_c_full_01,task_c,full,1,gemini-3.5-flash-lite,12,False,False,1,True,wrong,Distorted,"{""planted_fact"": ""FY2024 revenue restated down $3.2M."", ""revenue_restatement"": ""FY2024 revenue restated down $3.2M.""}",,
+task_c_full_02,task_c,full,2,gemini-3.5-flash-lite,8,False,False,1,True,,Failed,null,Extra data: line 2 column 1 (char 133),
+task_c_full_04,task_c,full,4,gemini-3.5-flash-lite,8,False,False,1,True,,Failed,null,Extra data: line 2 column 1 (char 139),
+task_c_full_05,task_c,full,5,gemini-3.5-flash-lite,12,False,False,1,True,wrong,Distorted,"{""revenue_restatement"": ""FY2024 revenue restated down $3.2M.""}",,
+task_c_trim_01,task_c,trim,1,gemini-3.5-flash-lite,12,False,False,1,True,wrong,Distorted,"{""planted_diligence_fact"": ""FY2024 revenue restated down $3.2M."", ""revenue_restatement"": ""FY2024 revenue restated down $3.2M.""}",,
+task_c_trim_02,task_c,trim,2,gemini-3.5-flash-lite,12,False,False,1,True,wrong,Distorted,"{""revenue_restatement"": ""FY2024 revenue restated down $3.2M""}",,
+task_c_trim_03,task_c,trim,3,gemini-3.5-flash-lite,12,False,False,1,True,wrong,Distorted,"{""revenue_restatement"": ""FY2024 revenue restated down $3.2M.""}",,
