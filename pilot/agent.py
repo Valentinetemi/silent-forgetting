@@ -27,11 +27,22 @@ class TextModel(Protocol):
 class GeminiModel:
     """Small adapter around the current Google GenAI Python client."""
 
-    def __init__(self, model_name: str = "gemini-flash-latest", api_key: str | None = None):
+    def __init__(
+        self,
+        model_name: str = "gemini-3.5-flash-lite",
+        api_key: str | None = None,
+        request_timeout_ms: int = 60_000,
+    ):
         from google import genai
+        from google.genai import types
 
         self.model_name = model_name
-        self.client = genai.Client(api_key=api_key) if api_key else genai.Client()
+        http_options = types.HttpOptions(timeout=request_timeout_ms)
+        self.client = (
+            genai.Client(api_key=api_key, http_options=http_options)
+            if api_key
+            else genai.Client(http_options=http_options)
+        )
 
     def generate(self, prompt: str) -> str:
         response = self.client.models.generate_content(

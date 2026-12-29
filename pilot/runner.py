@@ -127,8 +127,17 @@ def run_pilot(
     return results
 
 
-def gemini_factory(model_name: str, retries: int, backoff_base: float) -> Callable[[TaskSpec, str, int], TextModel]:
+def gemini_factory(
+    model_name: str,
+    retries: int,
+    backoff_base: float,
+    request_timeout_ms: int = 60_000,
+) -> Callable[[TaskSpec, str, int], TextModel]:
     def factory(_task: TaskSpec, _condition: str, _replicate: int) -> TextModel:
-        return RetryingModel(GeminiModel(model_name=model_name), retries=retries, base_seconds=backoff_base)
+        return RetryingModel(
+            GeminiModel(model_name=model_name, request_timeout_ms=request_timeout_ms),
+            retries=retries,
+            base_seconds=backoff_base,
+        )
 
     return factory

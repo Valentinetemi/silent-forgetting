@@ -59,6 +59,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--model", default=None, help="Gemini model ID; defaults to GEMINI_MODEL or gemini-3.5-flash-lite")
     parser.add_argument("--retries", type=int, default=3)
     parser.add_argument("--backoff-base", type=float, default=1.0)
+    parser.add_argument("--request-timeout", type=int, default=60_000, help="Gemini request timeout in milliseconds")
     parser.add_argument("--between-runs", type=float, default=0.0)
     parser.add_argument("--log-dir", type=Path, default=Path("logs"))
     parser.add_argument("--results-dir", type=Path, default=Path("results"))
@@ -77,7 +78,7 @@ def main() -> None:
     else:
         if not (os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")):
             raise SystemExit("Missing GEMINI_API_KEY (or GOOGLE_API_KEY). Copy .env.example to .env first.")
-        factory = gemini_factory(model_name, args.retries, args.backoff_base)
+        factory = gemini_factory(model_name, args.retries, args.backoff_base, args.request_timeout)
 
     results = run_pilot(
         model_factory=factory,
