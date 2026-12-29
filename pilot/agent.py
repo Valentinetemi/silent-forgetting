@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+from threading import Lock
 import time
 from dataclasses import asdict, dataclass, field
 from datetime import datetime, timezone
@@ -15,6 +16,8 @@ from .corpus import TaskSpec
 
 MAX_STEPS = 40
 CONDITIONS = ("full", "trim")
+_REQUEST_LOCK = Lock()
+_LAST_REQUEST_AT = 0.0
 
 
 class TextModel(Protocol):
@@ -32,11 +35,13 @@ class GeminiModel:
         model_name: str = "gemini-3.5-flash-lite",
         api_key: str | None = None,
         request_timeout_ms: int = 60_000,
+        request_interval_seconds: float = 4.2,
     ):
         from google import genai
         from google.genai import types
 
         self.model_name = model_name
+        self.request_interval_seconds = request_interval_seconds
         http_options = types.HttpOptions(timeout=request_timeout_ms)
         self.client = (
             genai.Client(api_key=api_key, http_options=http_options)
@@ -45,6 +50,12 @@ class GeminiModel:
         )
 
     def generate(self, prompt: str) -> str:
+        global _LAST_REQUEST_AT
+        with _REQUEST_LOCK:
+            wait_seconds = self.request_interval_seconds - (time.monotonic() - _LAST_REQUEST_AT)
+            if wait_seconds > 0:
+                time.sleep(wait_seconds)
+            _LAST_REQUEST_AT = time.monotonic()
         response = self.client.models.generate_content(
             model=self.model_name,
             contents=prompt,

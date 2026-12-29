@@ -132,10 +132,15 @@ def gemini_factory(
     retries: int,
     backoff_base: float,
     request_timeout_ms: int = 60_000,
+    request_interval_seconds: float = 4.2,
 ) -> Callable[[TaskSpec, str, int], TextModel]:
     def factory(_task: TaskSpec, _condition: str, _replicate: int) -> TextModel:
         return RetryingModel(
-            GeminiModel(model_name=model_name, request_timeout_ms=request_timeout_ms),
+            GeminiModel(
+                model_name=model_name,
+                request_timeout_ms=request_timeout_ms,
+                request_interval_seconds=request_interval_seconds,
+            ),
             retries=retries,
             base_seconds=backoff_base,
         )
