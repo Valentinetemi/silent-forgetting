@@ -56,7 +56,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--conditions", nargs="+", choices=list(CONDITIONS), default=list(CONDITIONS))
     parser.add_argument("--runs-per-condition", type=int, default=5)
     parser.add_argument("--max-steps", type=int, default=40)
-    parser.add_argument("--model", default=None, help="Gemini model ID; defaults to GEMINI_MODEL or gemini-flash-latest")
+    parser.add_argument("--model", default=None, help="Gemini model ID; defaults to GEMINI_MODEL or gemini-3.5-flash-lite")
     parser.add_argument("--retries", type=int, default=3)
     parser.add_argument("--backoff-base", type=float, default=1.0)
     parser.add_argument("--between-runs", type=float, default=0.0)
@@ -70,7 +70,7 @@ def main() -> None:
     load_dotenv()
     args = parse_args()
     tasks = load_tasks(args.tasks)
-    model_name = args.model or os.getenv("GEMINI_MODEL", "gemini-flash-latest")
+    model_name = args.model or os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
     if args.dry_run:
         def factory(task, _condition, _replicate):
             return DryRunModel(task)
