@@ -1,5 +1,11 @@
 # Silent Forgetting pilot
 
+> **Status (Dec 2026):** The "Distorted" labels in `results/` are false positives.
+> The grader compared cue answers by exact string match; on manual review, every
+> "Distorted" answer was actually correct (e.g. "FY2024 revenue restated down $3.2M").
+> The pilot therefore shows no forgetting signal yet, and its 9-document tasks are
+> too short to produce one. Next: a meaning-based grader and longer tasks.
+
 This pilot measures why an agent fails to use a fact it read earlier. It runs a
 small ReAct document agent against three synthetic task folders under `tasks/`.
 
@@ -50,6 +56,8 @@ behavior.
 | wrong, marker absent from final context | Lost |
 | wrong, marker present and cue answer right | Ignored |
 | wrong, marker present and cue answer wrong | Distorted |
+
+Note: the current grader checks the cue answer by exact string match, which produces false Distorted labels. It will be replaced with a meaning-based comparison.
 
 Every model context, raw action, tool call, and tool output is recorded in the
 run JSONL log so labels can be audited.
